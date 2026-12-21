@@ -19,3 +19,5 @@ Open index.html in a modern browser with game.js beside it. In the hosted source
 To host the portable edition on GitHub Pages, put the extracted files at the repository root and publish that folder through Pages. Keep the HTML and JavaScript together.
 
 Bug reports are welcome. Include the browser, screen size, input method and steps to reproduce. For gameplay changes, run the tests and check both wide and portrait screens.
+
+[Play Sunset Heat](https://kenzobro2005-oss.github.io/sunset-heat/)
